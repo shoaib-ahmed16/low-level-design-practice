@@ -64,7 +64,7 @@ public class SplitwiseService {
     public synchronized void settleUp(String payerId, String payeeId, double amount){
         User payer  = users.get(payerId);
         User payee = users.get(payeeId);
-        System.out.println(payer.getName() + "is Settle Up" + amount + " with "+payee.getName());
+        System.out.println(payer.getName() + " is Settle Up " + amount + " with "+payee.getName());
         // Settlement is like a reverse expense. payer owes less to payee.
         
         payee.getBalanceSheet().adjustBalance(payer, - amount);
